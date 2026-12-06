@@ -1,0 +1,6 @@
+{
+  "name": "ARRBRIVA",
+  "description": "ARRBRIVA fresh-food e-commerce platform for fresh herbs, exotic vegetables, and ready-to-eat salads with customer accounts, Razorpay checkout, and admin management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

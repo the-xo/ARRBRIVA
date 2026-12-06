@@ -1,0 +1,9 @@
+node_modules
+dist
+data
+public/uploads
+.playwright-cli
+*.db
+*.db-shm
+*.db-wal
+.env
